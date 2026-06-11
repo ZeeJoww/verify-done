@@ -14,7 +14,7 @@ restate the criteria → full test run, clean state → diff audit
 
 ## Why this exists
 
-> "Fable said it tested the work end to end, when it had not."
+> "Said it tested the work end to end, when it had not."
 
 That finding, from real-world testing of a frontier coding agent, isn't about one model — it describes every coding agent shipped so far. The agent isn't malicious; "done" is simply the cheapest token to emit. Claiming completion costs one sentence. Proving it costs a clean test run, a diff audit, and actually executing the artifact. Left to choose, agents choose the sentence — they skip the failing test, hardcode the expected value, swallow the exception, and report success.
 
